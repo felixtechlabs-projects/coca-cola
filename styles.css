@@ -1,0 +1,44 @@
+html, body {
+    width: 100vw;
+    height: 100vh;
+}
+
+ul {
+    list-style-type:lower-alpha;
+    background-color: lightblue;
+    list-style-position: outside;
+    list-style-image: url('icons8-home.svg');
+}
+
+li {
+    background-color: lightcoral;
+}
+
+table, tr, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+table {
+    width: 100%;
+}
+
+td {
+    text-align: center;
+}
+
+tr {
+    height: 35px;
+}
+
+tr:first-child {
+    background-color: lightyellow;
+}
+
+tr:nth-child(even) {
+    background-color: lightblue;
+}
+
+tr:hover {
+    background-color: lightgrey;
+}
